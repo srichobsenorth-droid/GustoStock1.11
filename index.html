@@ -1009,7 +1009,7 @@ function saveWithdraw() {
   showToast('✅ บันทึกรายการเบิกสำเร็จ');
 
   // บันทึกลง Google Sheet
-  fetch('https://script.google.com/macros/s/AKfycbzDLWVVtHJwS3lkBPPoVqfan0ptchHtlCZ5CMBuZHQ/dev', {
+  fetch('https://script.google.com/macros/s/AKfycbzZD9n6baaZiOYA0IPRk0hu48BBrIVEsNfxNBdsuL6kTMUgUnYs2HZV0_GAN8Sbefs5/exec', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(withdrawData)
